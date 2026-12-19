@@ -1,0 +1,97 @@
+item_id,sku_name,qty_in_sku_unit
+m01,Basmati Rice,0.25
+m01,Chicken Curry Cut,0.22
+m01,Onion,0.08
+m01,Tomato,0.05
+m01,Curd,0.04
+m01,Sunflower Oil,0.04
+m01,Whole Spices Mix,0.012
+m01,Ginger Garlic Paste,0.015
+m01,Coriander,0.01
+m01,Packaging Container,1
+m02,Basmati Rice,0.25
+m02,Mutton with Bone,0.22
+m02,Onion,0.08
+m02,Tomato,0.05
+m02,Curd,0.04
+m02,Sunflower Oil,0.04
+m02,Whole Spices Mix,0.012
+m02,Ginger Garlic Paste,0.015
+m02,Packaging Container,1
+m03,Basmati Rice,0.25
+m03,Paneer,0.05
+m03,Potato,0.08
+m03,Onion,0.08
+m03,Tomato,0.05
+m03,Curd,0.04
+m03,Sunflower Oil,0.04
+m03,Whole Spices Mix,0.012
+m03,Packaging Container,1
+m04,Paneer,0.18
+m04,Tomato,0.25
+m04,Amul Butter,0.03
+m04,Fresh Cream,0.05
+m04,Onion,0.05
+m04,Whole Spices Mix,0.008
+m04,Ginger Garlic Paste,0.01
+m04,Packaging Container,1
+m05,Chicken Curry Cut,0.22
+m05,Tomato,0.25
+m05,Amul Butter,0.03
+m05,Fresh Cream,0.05
+m05,Curd,0.03
+m05,Whole Spices Mix,0.008
+m05,Ginger Garlic Paste,0.01
+m05,Packaging Container,1
+m06,Toor Dal,0.12
+m06,Tomato,0.06
+m06,Onion,0.05
+m06,Sunflower Oil,0.02
+m06,Whole Spices Mix,0.005
+m06,Packaging Container,1
+m07,Tomato,0.4
+m07,Amul Butter,0.01
+m07,Fresh Cream,0.02
+m07,Whole Spices Mix,0.004
+m07,Packaging Container,1
+m08,Maida,0.09
+m08,Amul Butter,0.012
+m08,Curd,0.01
+m09,Maida,0.08
+m09,Sunflower Oil,0.005
+m10,Eggs,2
+m10,Tomato,0.12
+m10,Onion,0.08
+m10,Sunflower Oil,0.02
+m10,Whole Spices Mix,0.006
+m10,Packaging Container,1
+m11,Basmati Rice,0.22
+m11,Sunflower Oil,0.015
+m11,Whole Spices Mix,0.004
+m11,Packaging Container,1
+m12,Gulab Jamun Mix,0.06
+m12,Sunflower Oil,0.03
+m12,Packaging Container,1
+m13,Coke 300ml Can,1
+m14,Basmati Rice,0.75
+m14,Chicken Curry Cut,0.66
+m14,Onion,0.24
+m14,Tomato,0.15
+m14,Curd,0.12
+m14,Sunflower Oil,0.12
+m14,Whole Spices Mix,0.036
+m14,Ginger Garlic Paste,0.045
+m14,Coriander,0.03
+m14,Packaging Container,2
+m15,Curd,0.12
+m15,Onion,0.03
+m15,Tomato,0.02
+m15,Packaging Container,1
+m16,Mutton with Bone,0.3
+m16,Onion,0.1
+m16,Tomato,0.08
+m16,Curd,0.05
+m16,Sunflower Oil,0.03
+m16,Whole Spices Mix,0.012
+m16,Ginger Garlic Paste,0.015
+m16,Packaging Container,1

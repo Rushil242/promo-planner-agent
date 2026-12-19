@@ -1,0 +1,17 @@
+item_id,name,category,is_veg,menu_price
+m01,Chicken Biryani,Biryani,no,289
+m02,Mutton Biryani,Biryani,no,389
+m03,Veg Biryani,Biryani,yes,219
+m04,Paneer Butter Masala,Curry,yes,269
+m05,Butter Chicken,Curry,no,299
+m06,Dal Tadka,Curry,yes,179
+m07,Tomato Shorba,Soup,yes,129
+m08,Butter Naan,Bread,yes,49
+m09,Tandoori Roti,Bread,yes,29
+m10,Egg Curry,Curry,no,189
+m11,Jeera Rice,Rice,yes,139
+m12,Gulab Jamun (2 pcs),Dessert,yes,89
+m13,Coke 300ml,Beverage,yes,40
+m14,Chicken Biryani Family Pack,Biryani,no,749
+m15,Raita,Sides,yes,49
+m16,Mutton Rogan Josh,Curry,no,349

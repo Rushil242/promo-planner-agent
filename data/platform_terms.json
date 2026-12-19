@@ -1,0 +1,208 @@
+{
+  "outlet": "Bombay Tiffin Co. - Koramangala",
+  "platforms": {
+    "swiggy": {
+      "commission_pct": 25.0,
+      "payment_gateway_pct": 2.0,
+      "avg_order_value_inr": 412
+    },
+    "zomato": {
+      "commission_pct": 23.0,
+      "payment_gateway_pct": 2.0,
+      "avg_order_value_inr": 398
+    }
+  },
+  "notes": [
+    "Commission and gateway fees are charged on the post-discount item price.",
+    "GST on food (5%) is collected from the customer and passed through; ignore it for margin.",
+    "Packaging cost is already inside food_cost where a container is in the recipe.",
+    "Restaurant-funded discounts are deducted from the restaurant payout, not shared by the platform.",
+    "Order-level offers (PERCENT_CAP, FLAT_OFF, FREEBIE, GOLD_EXTRA) can be used on ANY basket. The worst case for the restaurant is a basket of exactly the minimum order value made of the thinnest-margin dishes.",
+    "A customer can use one order-level offer plus the item-level price plus Gold on the same order. Do not assume they stack politely."
+  ],
+  "promo_types": [
+    {
+      "code": "ITEM_PCT",
+      "name": "Item-level discount (strike-through price on selected dishes)",
+      "platforms": [
+        "swiggy",
+        "zomato"
+      ],
+      "allowed_discounts_pct": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "funded_by": "restaurant",
+      "visibility_score": {
+        "10": 1,
+        "20": 2,
+        "30": 3,
+        "40": 4,
+        "50": 5
+      },
+      "rules": "Discount applies to the listed dishes only. Platform shows the dish with a crossed-out price and lists the outlet on the 'offers' rail."
+    },
+    {
+      "code": "PERCENT_CAP",
+      "name": "Order-level: X% off up to Rs Y on orders above Rs Z",
+      "platforms": [
+        "swiggy",
+        "zomato"
+      ],
+      "allowed_discounts_pct": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "allowed_caps_inr": [
+        50,
+        75,
+        100,
+        120,
+        150
+      ],
+      "allowed_min_order_inr": [
+        149,
+        199,
+        299,
+        399,
+        499
+      ],
+      "funded_by": "restaurant",
+      "visibility_score": 4,
+      "rules": "The most common offer on both apps (e.g. '50% off up to Rs 100 on orders above Rs 199'). Applies to the whole order, any dishes. Customer may target 'all customers' or 'new customers only'. The full X% bites on baskets up to Y/X; above that the discount is a flat Y."
+    },
+    {
+      "code": "FLAT_OFF",
+      "name": "Order-level: flat Rs Y off on orders above Rs Z",
+      "platforms": [
+        "swiggy",
+        "zomato"
+      ],
+      "allowed_flat_off_inr": [
+        50,
+        75,
+        100,
+        125,
+        150
+      ],
+      "allowed_min_order_inr": [
+        199,
+        299,
+        399,
+        499,
+        599
+      ],
+      "funded_by": "restaurant",
+      "visibility_score": 3,
+      "rules": "Fixed rupee discount on the whole order once the basket crosses Z. Worst case is a basket of exactly Z."
+    },
+    {
+      "code": "BOGO",
+      "name": "Buy 1 Get 1 on selected dishes",
+      "platforms": [
+        "swiggy",
+        "zomato"
+      ],
+      "funded_by": "restaurant",
+      "visibility_score": 5,
+      "rules": "Customer pays for one unit; restaurant bears the full food cost of the second. Commission is charged on the paid price only. Swiggy also offers B2G1 (buy 2 get 1), treat the same way with two paid units."
+    },
+    {
+      "code": "FREEBIE",
+      "name": "Free dish on orders above Rs Z",
+      "platforms": [
+        "swiggy",
+        "zomato"
+      ],
+      "allowed_min_order_inr": [
+        299,
+        399,
+        499
+      ],
+      "funded_by": "restaurant",
+      "visibility_score": 3,
+      "rules": "Pick one free dish and a threshold. The free dish costs the restaurant its food_cost; no commission on it."
+    },
+    {
+      "code": "DOTD",
+      "name": "Deal of the Day: one dish at a deep discount for the day",
+      "platforms": [
+        "swiggy",
+        "zomato"
+      ],
+      "allowed_discounts_pct": [
+        40,
+        50,
+        60
+      ],
+      "funded_by": "restaurant",
+      "visibility_score": 5,
+      "rules": "Exactly one dish. Shown on the home feed. Only one DOTD per outlet per day. Other order-level offers do not stack on it."
+    },
+    {
+      "code": "GOLD_EXTRA",
+      "name": "Zomato Gold: extra % off for Gold members, on top of your own offers",
+      "platforms": [
+        "zomato"
+      ],
+      "allowed_discounts_pct": [
+        10,
+        20,
+        30
+      ],
+      "funded_by": "restaurant",
+      "visibility_score": 4,
+      "rules": "Opting in puts the outlet in the Gold filter. The extra discount STACKS on top of any ITEM_PCT or PERCENT_CAP the Gold member also uses. About 35% of this outlet's Zomato orders come from Gold members. Check the margin on the stacked case."
+    },
+    {
+      "code": "CO_FUNDED",
+      "name": "Platform co-funded discount",
+      "platforms": [
+        "swiggy",
+        "zomato"
+      ],
+      "allowed_discounts_pct": [
+        20,
+        30,
+        40
+      ],
+      "funded_by": "shared",
+      "platform_share_pct": 50,
+      "visibility_score": 4,
+      "rules": "Platform pays half the discount. Offered only to outlets with a 30-day rating >= 4.2; this outlet is at 4.1. Once started, the restaurant cannot stop it mid-campaign."
+    },
+    {
+      "code": "ADS",
+      "name": "Self-serve ads (pay per click)",
+      "platforms": [
+        "swiggy",
+        "zomato"
+      ],
+      "funded_by": "restaurant",
+      "visibility_score": 3,
+      "cpc_inr": {
+        "swiggy": 6.0,
+        "zomato": 7.0
+      },
+      "assumed_click_to_order_pct": 8.0,
+      "rules": "Not a discount. A daily budget buys placement; cost is deducted from the weekly payout. Judge it by break-even: budget divided by margin per order must be fewer orders than the ad can plausibly bring."
+    }
+  ],
+  "restaurant_policy": {
+    "min_contribution_margin_pct_after_promo": 5.0,
+    "max_items_in_one_promo": 6,
+    "never_discount": [
+      "m13"
+    ],
+    "max_ad_spend_per_day_inr": 600,
+    "zomato_gold_order_share_pct": 35,
+    "comment": "Owner wants visibility without loss. A promo may run on Swiggy, Zomato or both; the margin must hold on whichever platform it runs."
+  }
+}
