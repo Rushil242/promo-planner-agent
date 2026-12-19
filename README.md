@@ -1,9 +1,9 @@
 # Promo Planner Agent: submission by Rushil Chilakala
 
-[![Watch the 90-second walkthrough](video/poster.jpg)](video/promo-planner-video.mp4)
+https://github.com/user-attachments/assets/5611f7c7-d179-449d-a976-04fcf718f453
 
-**[▶ Watch the 90-second walkthrough](video/promo-planner-video.mp4)**: the plan, the safety rule, the traps it
-catches, where Claude is used, and the next iteration.
+**90-second walkthrough** (press play above; also in [`video/`](video/promo-planner-video.mp4)): the plan, the
+safety rule, the traps it catches, where Claude is used, and the next iteration.
 
 ## Start here
 
